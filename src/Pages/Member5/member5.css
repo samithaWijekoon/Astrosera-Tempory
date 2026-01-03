@@ -1,0 +1,198 @@
+.member5-container {
+    padding: 20px;
+    background-color: #f3f4f6;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #374151;
+}
+
+.analytics-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.analytics-header h1 {
+    font-size: 2rem;
+    color: #111827;
+}
+
+.report-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s;
+}
+
+.report-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Make full width on smaller screens */
+@media (max-width: 900px) {
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.chart-card,
+.heatmap-card,
+.activity-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+}
+
+.activity-card {
+    grid-column: 1 / -1;
+    /* Full width */
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f3f4f6;
+    padding-bottom: 10px;
+    color: #4b5563;
+}
+
+/* Simple CSS Chart */
+.simple-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 200px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #9ca3af;
+    border-left: 1px solid #9ca3af;
+    position: relative;
+}
+
+.chart-bar {
+    width: 10%;
+    background-color: #3b82f6;
+    border-radius: 4px 4px 0 0;
+    transition: height 0.5s ease;
+    position: relative;
+}
+
+.chart-bar:hover {
+    opacity: 0.8;
+}
+
+.chart-label {
+    position: absolute;
+    bottom: -25px;
+    width: 100%;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* Heatmap */
+.heatmap-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.heatmap-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.topic-name {
+    width: 100px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.progress-bg {
+    flex: 1;
+    height: 12px;
+    background-color: #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 6px;
+}
+
+.progress-fill.high {
+    background-color: #10b981;
+}
+
+.progress-fill.med {
+    background-color: #f59e0b;
+}
+
+.progress-fill.low {
+    background-color: #ef4444;
+}
+
+.percentage {
+    width: 40px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Activity Log */
+.activity-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.activity-item {
+    display: flex;
+    align-items: start;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    background-color: #eff6ff;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+}
+
+.activity-content h4 {
+    margin: 0 0 4px 0;
+    font-size: 1rem;
+    color: #1f2937;
+}
+
+.activity-content p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.activity-time {
+    margin-left: auto;
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
